@@ -10,6 +10,7 @@ Cherry Picks
 Notes:
 * Tweaked camera offset to 0.1 and it pulled hard right
   * Going back to defaults
+* Default value (0.6)
 
 ### resonant-mpc-interp Branch
 Notes:
