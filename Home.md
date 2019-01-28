@@ -1,3 +1,6 @@
-Battery SOC tweak from Kegman's fork
-Tweaked camera offset to 0.1 and it was way too much.
-Going back to defaults.
+Cherry Picks
+* Battery SOC tweak from Kegman's fork
+
+Notes:
+* Tweaked camera offset to 0.1 and it pulled hard right
+** Going back to defaults
